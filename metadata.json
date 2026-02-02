@@ -1,0 +1,5 @@
+{
+  "name": "AudioFlux Converter",
+  "description": "Conversor rápido de OGG para MP3 com análise de conteúdo por IA.",
+  "requestFramePermissions": []
+}
